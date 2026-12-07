@@ -166,8 +166,10 @@
       if (!file) throw new Error("no file");
       dl.href = "/api/files/downloads/" + rec.id + "/" + encodeURIComponent(file);
       dl.setAttribute("download", "");
-      ver.textContent = rec.version ? ("v" + rec.version) : "最新";
-      meta.textContent = "更新日期 " + (rec.updated || "").slice(0,10) + (rec.notes ? " · " + rec.notes : "");
+      var v = rec.version || "";
+      var m = v.match(/^([0-9.]+)\+([0-9]+)$/);
+      ver.textContent = m ? (m[1] + " · build " + m[2]) : (v || "最新");
+      meta.textContent = rec.notes || "最新版本，直接下載安裝。";
     })
     .catch(function(e){
       ver.textContent = "最新";
