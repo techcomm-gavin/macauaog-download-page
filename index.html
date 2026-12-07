@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#011835">
+<title>會員 App 下載 | 澳門神召會 Macau Assembly of God</title>
+<meta name="description" content="下載澳門神召會會員 App（Android），用登記電郵登入，進行聚會簽到與查看出席記錄。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --green:#008a20; --green-dark:#006c19; --navy:#011835;
+    --bg:#f9f9f9; --ink:#111827; --muted:#5b6577;
+    --line:#e3e6ec; --accent:#d8613c; --radius:18px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Noto Sans TC","Albert Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+    background:var(--bg); color:var(--ink); line-height:1.7;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:760px;margin:0 auto;padding:0 20px}
+
+  header.hero{
+    background:linear-gradient(160deg,var(--navy) 0%,#052a52 55%,#00492f 100%);
+    color:#fff; padding:52px 0 44px; position:relative; overflow:hidden;
+  }
+  header.hero::after{
+    content:""; position:absolute; right:-90px; top:-90px; width:280px; height:280px;
+    background:radial-gradient(circle,rgba(0,138,32,.45),transparent 68%); border-radius:50%;
+  }
+  .brand{display:flex; align-items:center; gap:12px; margin-bottom:26px}
+  .logo{
+    width:44px;height:44px;border-radius:12px;background:var(--green);
+    display:grid;place-items:center;font-weight:700;font-size:18px;letter-spacing:.5px;
+  }
+  .brand-name{font-weight:600;font-size:15px;letter-spacing:.3px;opacity:.95}
+  h1{font-size:clamp(26px,5vw,36px);margin:0 0 10px;font-weight:700;letter-spacing:-.5px}
+  .sub{margin:0;color:#c9d6e8;font-size:15px;max-width:44ch}
+  .en{display:block;font-family:"Albert Sans",sans-serif;font-size:13px;color:#9fb2cb;margin-top:6px;letter-spacing:.2px}
+
+  main{padding:36px 0 56px}
+  .card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:24px;box-shadow:0 8px 24px rgba(1,24,53,.05); margin-bottom:18px;
+  }
+  .card h2{margin:0 0 14px;font-size:17px;font-weight:700;display:flex;align-items:center;gap:8px}
+  .badge{
+    font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;
+    background:#e8f5ec;color:var(--green-dark);letter-spacing:.4px;
+  }
+  .badge.soon{background:#fff3ee;color:#b8441f}
+
+  .dl-row{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .meta{font-size:13px;color:var(--muted);margin:0}
+  .meta strong{color:var(--ink);font-weight:600}
+
+  a.btn{
+    display:inline-flex;align-items:center;gap:10px;
+    background:var(--green);color:#fff;text-decoration:none;
+    padding:14px 26px;border-radius:12px;font-weight:700;font-size:15px;
+    box-shadow:0 6px 16px rgba(0,138,32,.28); transition:transform .15s ease, background .15s ease;
+  }
+  a.btn:hover{background:var(--green-dark);transform:translateY(-1px)}
+  a.btn svg{width:18px;height:18px;fill:currentColor}
+  a.btn.disabled{background:#c3cbd8;box-shadow:none;pointer-events:none}
+
+  ol.steps{margin:0;padding-left:20px}
+  ol.steps li{margin-bottom:10px;font-size:14.5px}
+  ol.steps li:last-child{margin-bottom:0}
+  code{
+    background:#f1f3f7;border:1px solid var(--line);border-radius:6px;
+    padding:1px 6px;font-size:13px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+  }
+  .note{
+    font-size:13px;color:var(--muted);border-left:3px solid var(--accent);
+    padding:2px 0 2px 12px;margin:14px 0 0;
+  }
+  footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:12.5px}
+  footer a{color:var(--muted);text-decoration:none;border-bottom:1px dotted #b9c1cf}
+  .foot-row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  @media (max-width:520px){
+    .dl-row{flex-direction:column;align-items:flex-start}
+    a.btn{width:100%;justify-content:center}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brand">
+      <div class="logo">AOG</div>
+      <div class="brand-name">加拿大神召會澳門 · Macau Assembly of God</div>
+    </div>
+    <h1>會員 App 下載</h1>
+    <p class="sub">用你登記嘅電郵登入，聚會簽到、睇出席記錄，一按搞掂。
+      <span class="en">Download the Member App — check in at services with your registered email.</span>
+    </p>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+
+    <div class="card">
+      <h2>Android <span class="badge">最新版本</span></h2>
+      <div class="dl-row">
+        <div>
+          <p class="meta" style="margin-bottom:4px">版本 <strong id="ver">載入中…</strong></p>
+          <p class="meta" id="meta">檔案大小載入中…</p>
+        </div>
+        <a class="btn" id="dl" href="#" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16.5l-5-5h3V4h4v7.5h3l-5 5zM5 18h14v3H5z"/></svg>
+          下載 APK
+        </a>
+      </div>
+      <p class="note">適用於 Android 6.0 或以上。安裝時若提示「禁止安裝未知來源應用」，請在設定中允許你嘅瀏覽器安裝應用程式。</p>
+    </div>
+
+    <div class="card">
+      <h2>iOS <span class="badge soon">準備中</span></h2>
+      <p class="meta">iPhone 版本正透過 TestFlight 測試中，推出後會喺呢頁公佈。<br>
+        <span class="en">iOS build is in TestFlight testing and will be announced here.</span>
+      </p>
+      <a class="btn disabled" href="#">尚未推出</a>
+    </div>
+
+    <div class="card">
+      <h2>安裝步驟</h2>
+      <ol class="steps">
+        <li>用 Android 手機開呢一頁，按「下載 APK」。</li>
+        <li>下載完成後喺通知欄或「下載」資料夾開啟檔案。</li>
+        <li>若出現安全提示，選擇「仍要安裝」／允許安裝。</li>
+        <li>開啟 App，輸入你登記嘅電郵，收取驗證碼登入。</li>
+      </ol>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot-row">
+    <span>© <span id="yr">2026</span> 加拿大神召會澳門 Macau Assembly of God</span>
+    <span><a href="https://macauaog.org/" target="_blank" rel="noopener">教會網站</a></span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var RID = "aogmemberapk001";
+  var API = "/api/collections/downloads/records/" + RID;
+  var ver = document.getElementById("ver");
+  var meta = document.getElementById("meta");
+  var dl = document.getElementById("dl");
+  document.getElementById("yr").textContent = new Date().getFullYear();
+
+  fetch(API, {headers: {"Accept": "application/json"}})
+    .then(function(r){ if(!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(function(rec){
+      var file = rec.file;
+      if (!file) throw new Error("no file");
+      dl.href = "/api/files/downloads/" + rec.id + "/" + encodeURIComponent(file);
+      dl.setAttribute("download", "");
+      ver.textContent = rec.version ? ("v" + rec.version) : "最新";
+      meta.textContent = "更新日期 " + (rec.updated || "").slice(0,10) + (rec.notes ? " · " + rec.notes : "");
+    })
+    .catch(function(e){
+      ver.textContent = "最新";
+      meta.textContent = "暫時讀唔到版本資料，仍可直接下載。";
+      dl.href = "/apk";
+      dl.setAttribute("download", "");
+    });
+})();
+</script>
+</body>
+</html>
